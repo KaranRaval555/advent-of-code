@@ -1,0 +1,4 @@
+{:paths ["."]
+ :deps {}
+ :aliases
+ {:run {:main-opts ["-m" "day1"]}}}
